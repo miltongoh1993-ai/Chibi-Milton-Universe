@@ -1,0 +1,767 @@
+---
+title: Grace Garden Scene Structure
+document_id: 122
+status: VERIFIED
+version: 1.0
+owner: Milton Goh
+priority: CRITICAL
+source: Actual Godot project inspection
+---
+
+# Chibi Milton — Grace Garden
+## Scene Structure
+
+# Purpose
+
+This document records the actual scene structure of the Grace Garden Godot project.
+
+It explains:
+
+- every major scene
+- scene ownership
+- responsibilities
+- dependencies
+- safe extension points
+- areas that should not be heavily modified
+
+Future Codex sessions should read this before creating or refactoring scenes.
+
+---
+
+# Scene Philosophy
+
+The project already follows a fairly modular scene architecture.
+
+Generally:
+
+Main Scene
+
+↓
+
+Reusable Object Scenes
+
+↓
+
+Reusable UI Scene
+
+↓
+
+Manager Autoloads
+
+↓
+
+Data-driven gameplay
+
+Future work should continue this approach.
+
+---
+
+# Entry Scene
+
+```
+res://scenes/title_screen.tscn
+```
+
+Script
+
+```
+title_screen.gd
+```
+
+Responsibilities
+
+• Main Menu
+
+• Player Code
+
+• Settings
+
+• Credits
+
+• Background Story
+
+• Start Game
+
+Loads
+
+```
+main.tscn
+```
+
+Never embed gameplay here.
+
+---
+
+# Gameplay Scene
+
+```
+res://scenes/main.tscn
+```
+
+Script
+
+```
+main.gd
+```
+
+Purpose
+
+Master gameplay coordinator.
+
+Current responsibilities include
+
+• world initialization
+
+• collectible restoration
+
+• achievement events
+
+• UI coordination
+
+• premium content
+
+• Scripture Sky
+
+• cutscenes
+
+• player coordination
+
+• plane spawning
+
+• dialogue
+
+This is currently the largest gameplay script.
+
+Future systems should extend it through controllers rather than increasing its size dramatically.
+
+---
+
+# Main Scene Layout
+
+Current high-level structure
+
+```
+Main
+
+├── World
+
+├── Player
+
+├── HolySpiritBird
+
+├── HUD
+
+├── Sun
+
+├── Environment
+```
+
+The World branch contains nearly all gameplay objects.
+
+---
+
+# Player Scene
+
+```
+objects/player.tscn
+```
+
+Script
+
+```
+player.gd
+```
+
+Type
+
+CharacterBody3D
+
+Responsibilities
+
+• movement
+
+• swimming
+
+• diving
+
+• interaction
+
+• animation
+
+• vehicle state
+
+• Golden Orb
+
+• signals
+
+Player progression is NOT stored here.
+
+---
+
+# Holy Spirit Bird Scene
+
+```
+objects/holy_spirit_bird.tscn
+```
+
+Script
+
+```
+holy_spirit_bird.gd
+```
+
+Responsibilities
+
+• follow player
+
+• hover
+
+• idle
+
+• completion animation
+
+• particles
+
+Future additions
+
+• Scripture writing
+
+• Sacred Focus Mode
+
+Avoid replacing this scene.
+
+Extend it.
+
+---
+
+# Bench Scene
+
+```
+objects/bench.tscn
+```
+
+Script
+
+```
+bench.gd
+```
+
+Purpose
+
+Reusable interaction object.
+
+Contains
+
+interaction trigger
+
+seat anchor
+
+exit anchor
+
+bench id
+
+Achievement tracking occurs elsewhere.
+
+---
+
+# Sleeping Object
+
+```
+objects/sleeping_bag.tscn
+```
+
+Script
+
+```
+sleeping_bag.gd
+```
+
+Despite the name,
+
+this represents the outdoor bed interaction.
+
+Supports
+
+• sleep
+
+• I Need a Nap
+
+• future Sacred Focus Mode
+
+Do not rename merely for cosmetic reasons.
+
+---
+
+# Living Scripture Fragment
+
+```
+objects/living_scripture_fragment.tscn
+```
+
+Script
+
+```
+living_scripture_fragment.gd
+```
+
+Purpose
+
+Primary devotional collectible.
+
+Contains
+
+Area3D
+
+Glow
+
+Particles
+
+Verse data
+
+Sky data
+
+Signals
+
+This is already data-driven.
+
+Future fragments should reuse this scene.
+
+---
+
+# Scripture Sky Display
+
+Display Scene
+
+```
+objects/scripture_sky_display.tscn
+```
+
+Display Script
+
+```
+scripture_sky_display.gd
+```
+
+Manager
+
+```
+scripture_sky_manager.gd
+```
+
+Responsibilities
+
+Spawn sky verses
+
+Restore collected verses
+
+Prevent duplicates
+
+This architecture should also support the future devotional sky text.
+
+---
+
+# Shiny Star
+
+```
+objects/shiny_star.tscn
+```
+
+Script
+
+```
+shiny_star.gd
+```
+
+Purpose
+
+Premium collectible.
+
+Contains
+
+Area3D
+
+Animation
+
+Particles
+
+Signal
+
+Persistence handled by GameState.
+
+---
+
+# Futuristic Plane
+
+```
+objects/futuristic_plane.tscn
+```
+
+Script
+
+```
+futuristic_plane.gd
+```
+
+Purpose
+
+Premium vehicle.
+
+Contains
+
+Plane model
+
+Pilot anchor
+
+Exit anchor
+
+Particles
+
+Flight controller
+
+Landing logic
+
+Separate from player controller.
+
+---
+
+# Golden Light Orb
+
+```
+objects/golden_light_orb.tscn
+```
+
+Script
+
+```
+golden_light_orb.gd
+```
+
+Spawned dynamically.
+
+Not permanently placed.
+
+Premium ability.
+
+---
+
+# Water Volume
+
+```
+objects/water_volume.tscn
+```
+
+Script
+
+```
+water_volume.gd
+```
+
+Purpose
+
+Swimming
+
+Diving
+
+Riverbed detection
+
+Underwater transitions
+
+Supports
+
+Deep Diver achievement.
+
+---
+
+# Fountain
+
+```
+objects/fountain.tscn
+```
+
+Environment interaction object.
+
+Referenced during completion flow.
+
+---
+
+# Patreon Sky Island
+
+```
+objects/patreon_sky_island.tscn
+```
+
+Script
+
+```
+patreon_sky_island.gd
+```
+
+Premium supporter area.
+
+Should remain isolated from base progression.
+
+---
+
+# New Exploration Island
+
+```
+objects/new_exploration_island.tscn
+```
+
+World expansion area.
+
+Contains
+
+Outdoor bed
+
+Additional exploration
+
+Future devotional location
+
+---
+
+# HUD Scene
+
+```
+ui/game_hud.tscn
+```
+
+Script
+
+```
+hud.gd
+```
+
+Contains
+
+Achievement Panel
+
+Pause
+
+Settings
+
+Help
+
+Fragment Counter
+
+Star Counter
+
+Dialogue
+
+Notifications
+
+Prompt Labels
+
+Completion Panel
+
+Underwater Overlay
+
+Mobile Controls
+
+This scene is already large.
+
+Future devotional UI should be modular.
+
+---
+
+# Camera
+
+Camera Script
+
+```
+view.gd
+```
+
+Responsibilities
+
+Third-person camera
+
+Zoom
+
+Rotation
+
+Flight camera
+
+Touch camera
+
+Future Sacred Focus camera should become a dedicated controller instead of modifying this script heavily.
+
+---
+
+# Scene Relationships
+
+```
+Title Screen
+
+↓
+
+Main
+
+↓
+
+Player
+
+↓
+
+HUD
+
+↓
+
+World Objects
+
+↓
+
+Autoload Managers
+```
+
+Collectibles never own saves.
+
+Managers own saves.
+
+---
+
+# Planned Sacred Focus Scenes
+
+Recommended additions
+
+```
+objects/
+
+devotional_book.tscn
+
+sacred_focus_controller.tscn
+
+devotional_sky_display.tscn
+
+ui/
+
+devotional_library.tscn
+
+devotional_book_prompt.tscn
+
+devotional_reader.tscn
+
+narration_controls.tscn
+```
+
+Keep each scene focused.
+
+---
+
+# Scene Ownership
+
+Player Scene
+
+↓
+
+movement
+
+Holy Spirit Bird
+
+↓
+
+companion
+
+HUD
+
+↓
+
+UI
+
+Main
+
+↓
+
+coordination
+
+Managers
+
+↓
+
+persistent systems
+
+Objects
+
+↓
+
+interactions
+
+---
+
+# Scene Design Rules
+
+A scene should own
+
+one responsibility.
+
+Avoid scenes that attempt to own
+
+UI
+
+movement
+
+save
+
+achievements
+
+camera
+
+all together.
+
+---
+
+# Regression Checklist
+
+✓ Title Screen loads
+
+✓ Main Scene loads
+
+✓ Player loads
+
+✓ Holy Spirit Bird loads
+
+✓ HUD loads
+
+✓ Water works
+
+✓ Bench works
+
+✓ Bed works
+
+✓ Scripture Fragment works
+
+✓ Scripture Sky works
+
+✓ Plane works
+
+✓ Golden Orb works
+
+✓ Patreon Sky Island works
+
+✓ Completion sequence still functions
+
+✓ Sacred Focus Mode does not replace existing scenes unnecessarily
+
+---
+
+# Codex Notes
+
+Before modifying a scene
+
+1. Search where it is instanced.
+
+2. Search attached scripts.
+
+3. Search exported variables.
+
+4. Search emitted signals.
+
+5. Check save implications.
+
+6. Test browser build.
+
+7. Test mobile controls.
+
+Never replace a working reusable scene simply to add one feature.
+
+Prefer composition over replacement.

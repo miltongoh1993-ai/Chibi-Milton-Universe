@@ -1,0 +1,354 @@
+---
+title: Development Standards
+document_id: 001
+status: AUTHORITATIVE
+version: 1.0
+owner: Milton Goh
+last_updated: 2026-07
+applies_to:
+  - Entire Chibi Milton Universe
+priority: Critical
+
+related_documents:
+  - 000_UNIVERSE_CANON.md
+  - 010_AI_DEVELOPER_START_HERE.md
+  - 020_PROJECT_STATE.md
+
+implementation_status: Active
+---
+
+# Chibi Milton Universe Development Standards
+
+## Purpose
+
+This document establishes the engineering, architectural, documentation, and development standards for every project within the Chibi Milton Universe.
+
+These standards apply to:
+
+- Gameplay programming
+- UI
+- Art implementation
+- Audio
+- Animation
+- Documentation
+- AI-assisted development
+- Future contributors
+
+---
+
+# Primary Development Goal
+
+Every change should improve the Chibi Milton Universe while preserving existing functionality.
+
+The order of priority is:
+
+1. Preserve player experience.
+2. Preserve stability.
+3. Preserve documentation accuracy.
+4. Maintain modular architecture.
+5. Add new features.
+6. Optimize performance.
+
+---
+
+# Repository Philosophy
+
+The repository is the permanent knowledge base of the Chibi Milton Universe.
+
+It is not merely source code.
+
+It contains:
+
+- Canon
+- Design
+- Engineering
+- Technical standards
+- Documentation
+- Roadmaps
+
+Documentation is considered part of the product.
+
+---
+
+# Architecture Philosophy
+
+The Chibi Milton Universe consists of:
+
+- Shared Framework
+- Independent Worlds
+
+Each world owns:
+
+- gameplay
+- progression
+- achievements
+- collectibles
+- save files
+
+Shared systems provide reusable infrastructure.
+
+---
+
+# Save Data Rule
+
+Every world maintains an independent save file.
+
+Example:
+
+GraceGarden.save
+
+DarkForest.save
+
+Future worlds will each maintain their own save files.
+
+Shared save architecture is encouraged.
+
+Shared progression is prohibited.
+
+---
+
+# Feature Development Rule
+
+Before implementing a new feature:
+
+1. Understand its purpose.
+2. Read the relevant documentation.
+3. Identify dependent systems.
+4. Preserve backward compatibility whenever practical.
+5. Update documentation after implementation.
+
+---
+
+# Regression Prevention
+
+Every implementation should preserve:
+
+- existing gameplay
+- player saves
+- premium unlocks
+- achievements
+- collectibles
+- UI
+- interactions
+
+Never remove an existing feature unless explicitly instructed.
+
+---
+
+# Shared Framework Rule
+
+Shared systems should remain free of world-specific logic.
+
+Examples include:
+
+- Character Controller
+- Camera
+- Audio
+- Input
+- Analytics
+- Scene Loading
+- UI Framework
+
+Grace Garden-specific logic belongs inside Grace Garden.
+
+Dark Forest-specific logic belongs inside Dark Forest.
+
+---
+
+# Modularity
+
+Prefer:
+
+small reusable systems
+
+instead of
+
+large monolithic systems.
+
+Every system should have one primary responsibility.
+
+---
+
+# AI Development Standards
+
+AI coding assistants should:
+
+- preserve functionality
+- avoid unnecessary rewrites
+- extend existing systems where practical
+- document architectural changes
+- ask for clarification when uncertain
+
+Never invent gameplay requirements.
+
+---
+
+# Documentation Rule
+
+Every major feature must be documented.
+
+Whenever implementation changes:
+
+Update the corresponding Markdown document.
+
+Outdated documentation should be corrected as part of the same milestone.
+
+---
+
+# File Naming Standards
+
+Markdown:
+
+PascalCase with numeric prefixes.
+
+Examples:
+
+000_UNIVERSE_CANON.md
+
+101_WORLD_OVERVIEW.md
+
+220_ANALYTICS_AND_TELEMETRY.md
+
+Godot Scenes:
+
+PascalCase
+
+Examples:
+
+GraceGarden.tscn
+
+HolySpiritBird.tscn
+
+PlayerController.gd
+
+Avoid:
+
+Scene1
+
+Temp
+
+NewScene
+
+Test2
+
+---
+
+# Folder Organization
+
+Separate documentation by responsibility.
+
+Universe
+
+↓
+
+Framework
+
+↓
+
+Worlds
+
+↓
+
+References
+
+↓
+
+Engineering
+
+Avoid mixing unrelated systems.
+
+---
+
+# Commit Standards
+
+Each Git commit should represent one logical change.
+
+Good examples:
+
+docs: add Grace Garden development bible
+
+feat: implement Sacred Focus Mode
+
+fix: preserve Scripture Sky after devotional
+
+Avoid combining unrelated changes into one commit.
+
+---
+
+# Testing Requirements
+
+Before completing any implementation:
+
+Verify:
+
+□ Project builds successfully.
+
+□ Grace Garden launches.
+
+□ Existing saves still load.
+
+□ Existing achievements remain obtainable.
+
+□ Existing premium unlocks function.
+
+□ UI remains functional.
+
+□ No new warnings or errors introduced.
+
+---
+
+# Performance Philosophy
+
+Optimization is encouraged.
+
+However:
+
+Performance improvements must not noticeably reduce:
+
+- readability
+- atmosphere
+- visual quality
+- player experience
+
+Prefer intelligent optimization over aggressive simplification.
+
+---
+
+# Definition of Done
+
+A feature is complete only when:
+
+✓ Implementation works.
+
+✓ Documentation is updated.
+
+✓ Regression tests pass.
+
+✓ Existing gameplay remains intact.
+
+✓ The feature aligns with the Chibi Milton Universe canon.
+
+---
+
+# Final Principle
+
+Build for the next ten years, not the next ten days.
+
+Every design decision should make future expansion easier while protecting the long-term integrity of the Chibi Milton Universe.
+
+---
+
+# Related Documents
+
+- 000_UNIVERSE_CANON.md
+- 010_AI_DEVELOPER_START_HERE.md
+- 020_PROJECT_STATE.md
+
+---
+
+# Revision History
+
+## Version 1.0
+
+- Established development and engineering standards for the Chibi Milton Universe.
+- Defined architectural, documentation, testing, and AI-assisted development rules.

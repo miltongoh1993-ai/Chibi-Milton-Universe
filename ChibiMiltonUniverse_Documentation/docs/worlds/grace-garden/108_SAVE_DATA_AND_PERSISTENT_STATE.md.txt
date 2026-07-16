@@ -1,0 +1,420 @@
+---
+title: Grace Garden Save Data and Persistent State
+document_id: 108
+status: AUTHORITATIVE
+version: 1.0
+owner: Milton Goh
+priority: CRITICAL
+---
+
+# Grace Garden Save Data and Persistent State
+
+## Purpose
+
+This document defines every piece of player data that belongs to Grace Garden.
+
+It prevents accidental save corruption, prevents future Codex sessions from merging worlds, and documents save migration expectations.
+
+---
+
+# Golden Rule
+
+Grace Garden and Dark Forest NEVER share a save database.
+
+Each world owns:
+
+• achievements
+• collectibles
+• progression
+• unlocks
+• analytics identifiers
+• world state
+
+Shared save architecture is allowed.
+
+Shared save data is prohibited.
+
+---
+
+# Save Philosophy
+
+A player's progress should survive:
+
+- browser refresh
+- browser restart
+- computer restart
+- game update
+- minor save schema changes
+
+Progress should never disappear without deliberate user action.
+
+---
+
+# Save Categories
+
+## Permanent
+
+Examples:
+
+- achievement unlocks
+- Living Scripture Fragment completion
+- Shiny Star completion
+- Player Code redemption
+- premium unlocks
+- settings
+
+---
+
+## Session
+
+Examples:
+
+- player position
+- active plane
+- temporary UI
+- Scripture visible in sky
+- current Sacred Focus Mode frame
+
+---
+
+## Analytics
+
+Never store analytics together with gameplay progression.
+
+Analytics should be exportable independently.
+
+---
+
+# Grace Garden Save Namespace
+
+Recommended:
+
+save/
+    grace_garden.save
+
+or
+
+save/
+    grace_garden.json
+
+Never:
+
+shared_world.save
+
+Never:
+
+player_progress.save
+
+unless it internally separates worlds.
+
+---
+
+# World Identifier
+
+Grace Garden should always identify itself as
+
+world_id = "grace_garden"
+
+Dark Forest should use
+
+world_id = "dark_forest"
+
+Never reuse identifiers.
+
+---
+
+# Permanent Progress
+
+Store:
+
+✓ achievements
+
+✓ premium unlocks
+
+✓ Future7 redeemed
+
+✓ costume unlocked
+
+✓ plane unlocked
+
+✓ Golden Orb unlocked
+
+✓ Scripture fragments collected
+
+✓ Shiny Stars collected
+
+✓ settings
+
+---
+
+# Session Progress
+
+Store separately:
+
+current sky Scripture
+
+current player position
+
+current plane position
+
+temporary effects
+
+Sacred Focus Mode state
+
+current devotional
+
+These should reset naturally between sessions unless intentionally restored.
+
+---
+
+# Achievement Save Rules
+
+Each achievement should have an independent save key.
+
+Never infer one achievement from another.
+
+Known regression risks:
+
+Touch the Stars
+
+I Need a Nap
+
+Always regression test these.
+
+---
+
+# Living Scripture Fragment Save Rules
+
+Each fragment has:
+
+unique id
+
+collected state
+
+verse mapping
+
+Never reorder identifiers.
+
+If additional fragments are added later:
+
+append
+
+do not renumber existing ids.
+
+---
+
+# Shiny Star Save Rules
+
+Same philosophy:
+
+stable ids
+
+append-only numbering
+
+never renumber existing stars.
+
+---
+
+# Premium Unlock Rules
+
+Future7 redemption permanently unlocks:
+
+• Futuristic Costume
+
+• Plane
+
+• Golden Orb
+
+• Shiny Stars
+
+• Premium badges
+
+Never require re-entering the code after successful redemption.
+
+---
+
+# Sacred Focus Mode Save Rules
+
+Weekly content itself is NOT permanently stored.
+
+Potential saved values:
+
+last devotional opened
+
+read mode used
+
+read completion
+
+Weekly content rotates.
+
+Current devotional frame is session state.
+
+Only the final sky frame remains for the current run.
+
+---
+
+# Save Versioning
+
+Every save should contain:
+
+save_version
+
+world_id
+
+timestamp
+
+Future schema changes require migration.
+
+Never silently discard old saves.
+
+---
+
+# Save Migration Rules
+
+If fields change:
+
+1. detect version
+
+2. migrate
+
+3. preserve progress
+
+4. write upgraded save
+
+Never overwrite with defaults.
+
+---
+
+# Browser Storage
+
+Grace Garden should continue supporting browser deployment.
+
+Persistence should survive:
+
+refresh
+
+tab close
+
+browser restart
+
+subject to browser storage availability.
+
+---
+
+# Backup Philosophy
+
+Before modifying save code:
+
+Git checkpoint
+
+backup sample saves
+
+test old saves
+
+test new saves
+
+---
+
+# Dark Forest Isolation
+
+Dark Forest owns:
+
+its own achievements
+
+its own collectibles
+
+its own unlocks
+
+its own analytics
+
+its own save file
+
+Grace Garden must never read or overwrite Dark Forest progression.
+
+---
+
+# Shared Framework
+
+Allowed:
+
+serializer
+
+save manager
+
+JSON helper
+
+migration helper
+
+Not allowed:
+
+shared progression
+
+shared collectible arrays
+
+shared achievement tables
+
+---
+
+# Analytics Separation
+
+Analytics should include
+
+world_id
+
+event_name
+
+timestamp
+
+Never use analytics as gameplay persistence.
+
+---
+
+# Regression Checklist
+
+✓ Existing save loads
+
+✓ New save works
+
+✓ Future7 persists
+
+✓ Costume persists
+
+✓ Plane persists
+
+✓ Golden Orb persists
+
+✓ 10 Scripture Fragments persist
+
+✓ 10 Shiny Stars persist
+
+✓ Touch the Stars badge loads
+
+✓ I Need a Nap badge loads
+
+✓ Grace Garden save untouched by Dark Forest
+
+✓ Dark Forest save untouched by Grace Garden
+
+✓ Save migration succeeds
+
+---
+
+# Codex Notes
+
+Before changing save logic:
+
+inspect existing format
+
+identify schema
+
+preserve compatibility
+
+create Git checkpoint
+
+test old saves
+
+test new saves
+
+update documentation
+
+Never reset player progress simply because a new field was added.

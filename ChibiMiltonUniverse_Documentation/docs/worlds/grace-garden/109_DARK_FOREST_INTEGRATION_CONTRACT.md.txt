@@ -1,0 +1,319 @@
+---
+title: Grace Garden - Dark Forest Integration Contract
+document_id: 109
+status: AUTHORITATIVE
+version: 1.0
+priority: CRITICAL
+---
+
+# Grace Garden – Dark Forest Integration Contract
+
+## Purpose
+
+This document defines the architectural contract between Grace Garden and Dark Forest.
+
+Dark Forest expands the Chibi Milton Universe.
+
+It must never overwrite, replace or weaken Grace Garden.
+
+---
+
+# Golden Rule
+
+Grace Garden remains the production foundation.
+
+Dark Forest is a separate world.
+
+They are siblings.
+
+Dark Forest is NOT Grace Garden version 2.
+
+---
+
+# Shared Philosophy
+
+Both games belong to the same universe.
+
+They should feel related while having different gameplay identities.
+
+Shared:
+
+• Chibi Milton
+
+• Holy Spirit Bird
+
+• UI language
+
+• Art direction
+
+• Audio identity
+
+• Save architecture pattern
+
+• Analytics framework
+
+• Input philosophy
+
+Not shared:
+
+• Save database
+
+• Achievements
+
+• Collectibles
+
+• Story progression
+
+• Boss progression
+
+• Enemy progression
+
+---
+
+# Independent Save Data
+
+Grace Garden owns:
+
+- achievements
+- Scripture Fragments
+- Shiny Stars
+- Future7 unlocks
+- devotional progress
+
+Dark Forest owns:
+
+- enemy progression
+- zone progression
+- boss progression
+- Dark Forest collectibles
+- Dark Forest achievements
+
+Never merge them.
+
+---
+
+# Shared Character Rules
+
+Default Chibi Milton
+
+must remain visually identical.
+
+Holy Spirit Bird
+
+must remain:
+
+- white
+- halo
+- wings only
+- no human arms
+- one-third Chibi Milton height
+
+---
+
+# Shared Asset Rules
+
+Reusable assets:
+
+animations
+
+camera
+
+controller
+
+audio buses
+
+UI framework
+
+transition system
+
+save framework
+
+Never duplicate identical framework code unnecessarily.
+
+---
+
+# World Identity
+
+Grace Garden
+
+Peace
+
+Scripture
+
+Exploration
+
+Rest
+
+Hope
+
+Dark Forest
+
+Danger
+
+Spiritual warfare
+
+Enemy encounters
+
+Bosses
+
+Progression
+
+Victory
+
+These identities should remain distinct.
+
+---
+
+# Portal Philosophy
+
+Future worlds may be accessed through portals.
+
+Loading another world must not:
+
+erase Grace Garden
+
+reset Grace Garden
+
+rewrite Grace Garden save
+
+---
+
+# Analytics
+
+Each event must include
+
+world_id
+
+Example
+
+grace_garden
+
+dark_forest
+
+Never mix reports.
+
+---
+
+# Future Compatibility
+
+Future worlds should follow exactly the same architecture.
+
+Each world owns:
+
+its own
+
+save
+
+achievements
+
+collectibles
+
+progression
+
+analytics
+
+---
+
+# Character Compatibility
+
+Characters that may appear across worlds:
+
+White Angel
+
+Empowered White Angel
+
+Chibi White Angel
+
+Chibi Jesus
+
+Holy Spirit Bird
+
+Chibi Devil
+
+Horned Devil
+
+Mutated Horned Devil
+
+Black Dragon Demon
+
+Devil Dragon
+
+Nine-Headed Black Serpent Demon
+
+Character canon remains shared.
+
+Gameplay remains world-specific.
+
+---
+
+# Framework Rules
+
+Allowed
+
+shared input
+
+shared camera
+
+shared save helper
+
+shared serializer
+
+shared analytics helper
+
+shared settings
+
+Not allowed
+
+shared achievement arrays
+
+shared collectible arrays
+
+shared world progression
+
+shared save files
+
+---
+
+# Migration Rules
+
+When adding Dark Forest
+
+never modify Grace Garden save format unless migration exists.
+
+Always maintain backward compatibility.
+
+---
+
+# Regression Checklist
+
+✓ Grace Garden save untouched
+
+✓ Dark Forest save untouched
+
+✓ Analytics separated
+
+✓ Character canon preserved
+
+✓ Shared framework intact
+
+✓ World identities preserved
+
+✓ Portal transitions work
+
+✓ No cross-world achievement unlocks
+
+✓ No shared collectible tracking
+
+✓ No shared progression
+
+---
+
+# Final Principle
+
+Grace Garden is home.
+
+Dark Forest is the adventure beyond home.
+
+Both strengthen the Chibi Milton Universe.
+
+Neither replaces the other.

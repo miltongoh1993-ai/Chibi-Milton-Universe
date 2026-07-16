@@ -1,0 +1,470 @@
+---
+title: Grace Garden Immersive Devotional Experience
+document_id: 113
+status: AUTHORITATIVE
+version: 1.0
+owner: Milton Goh
+priority: CRITICAL
+---
+
+# Chibi Milton — Grace Garden
+## Immersive Devotional Experience
+
+# Purpose
+
+This document defines the complete design, player experience, visual language, interaction flow, audio behavior, and implementation requirements for the Immersive Devotional Experience.
+
+This feature is intended to become one of Grace Garden's signature experiences.
+
+It transforms devotional reading from a simple UI menu into an immersive moment of worship, meditation, and reflection.
+
+---
+
+# Core Vision
+
+The player should not merely read a devotional.
+
+The player should experience it.
+
+Everything in Grace Garden temporarily fades into the background while God's Word becomes the center of attention.
+
+---
+
+# Emotional Goals
+
+Players should feel:
+
+- peaceful
+- safe
+- encouraged
+- focused
+- spiritually refreshed
+- emotionally connected to Scripture
+
+Never rushed.
+
+Never overwhelmed.
+
+Never distracted.
+
+---
+
+# Location
+
+The experience begins at the interactive **Chibi Milton Devotional Book**.
+
+The book is placed beside the outdoor bed so the two objects naturally belong together.
+
+---
+
+# Devotional Book
+
+The supplied GLB model is the canonical model.
+
+Required visual effects:
+
+- soft golden glow
+- floating golden particles
+- gentle bloom
+- subtle page shimmer
+- optional slow hovering motion
+
+The glow should attract attention without becoming distracting.
+
+---
+
+# Player Prompt
+
+When entering interaction range:
+
+Display exactly:
+
+> **Do you want to read through Chibi Milton's Devotional Book?**
+
+Buttons:
+
+- Yes
+- No
+
+Selecting **No** returns immediately to gameplay.
+
+Selecting **Yes** opens the Devotional Library.
+
+---
+
+# Weekly Content
+
+Content rotates weekly.
+
+Not daily.
+
+Potential categories:
+
+- Weekly Devotional
+- Sermon Notes
+- Bible Studies
+- Articles
+- Testimonies
+- Archive
+
+Weekly updates allow higher-quality content and reduce pressure.
+
+---
+
+# Reading Modes
+
+Three modes are supported.
+
+## Read
+
+Traditional reading interface.
+
+No cinematic presentation.
+
+---
+
+## Read in Sky
+
+Launches Sacred Focus Mode.
+
+---
+
+## Read to Me
+
+Narrated presentation with playback controls.
+
+---
+
+# Sacred Focus Mode
+
+This is the signature experience.
+
+It should feel like entering a sacred moment rather than a cutscene.
+
+---
+
+# Sequence
+
+1. Player selects **Read in Sky**.
+
+2. UI fades.
+
+3. Gameplay controls are suspended.
+
+4. Chibi Milton walks (or is gently positioned) onto the nearby outdoor bed.
+
+5. Chibi Milton lies down.
+
+6. Camera slowly reframes.
+
+7. World outside the devotional experience gradually blurs.
+
+8. World lighting gently darkens into a peaceful evening atmosphere.
+
+9. Background music ducks to approximately **30%** volume.
+
+10. Ambient environmental sounds continue softly.
+
+11. Holy Spirit Bird flies upward.
+
+12. Holy Spirit Bird begins a graceful zigzag flight path.
+
+13. Golden sparkles trail behind Holy Spirit Bird.
+
+14. Sparkles become glowing Scripture text.
+
+15. Text appears one frame at a time.
+
+16. Player watches the devotional unfold naturally.
+
+17. Devotional completes.
+
+18. Earlier text frames fade.
+
+19. The final text frame remains visible.
+
+20. Camera returns to gameplay.
+
+21. World lighting restores.
+
+22. Blur fades away.
+
+23. Music returns gradually.
+
+24. Gameplay resumes.
+
+---
+
+# Focus Elements
+
+During Sacred Focus Mode only these remain visually emphasized:
+
+- Chibi Milton
+- Holy Spirit Bird
+- Devotional Book
+- Scripture text
+
+Everything else becomes visually secondary.
+
+---
+
+# World Blur
+
+The blur should be gentle.
+
+The player should still recognize Grace Garden.
+
+Never use a blur so strong that the world becomes unrecognizable.
+
+---
+
+# Evening Atmosphere
+
+The world darkens slightly.
+
+It should resemble a peaceful golden-hour evening.
+
+Not nighttime horror.
+
+Not stormy.
+
+Not gloomy.
+
+The Scripture should glow more brightly against the darker sky.
+
+---
+
+# Holy Spirit Bird Animation
+
+Holy Spirit Bird should never instantly create text.
+
+Instead:
+
+fly
+
+pause
+
+change direction
+
+continue
+
+Each movement leaves golden particles.
+
+Particles gradually become readable words.
+
+This animation makes Scripture feel alive.
+
+---
+
+# Golden Sparkles
+
+Particles should feel:
+
+light
+
+graceful
+
+magical
+
+peaceful
+
+Never explosive.
+
+Never chaotic.
+
+Never like combat magic.
+
+---
+
+# Sky Text
+
+Scripture should appear:
+
+large
+
+golden
+
+glowing
+
+easy to read
+
+floating naturally in the sky
+
+Spacing should remain comfortable.
+
+---
+
+# Final Sky Frame
+
+After the devotional ends:
+
+Only the final devotional frame remains.
+
+This final frame stays visible for the remainder of the current Grace Garden session.
+
+Beginning another devotional may intentionally replace it.
+
+---
+
+# Read to Me
+
+Narration controls:
+
+- Play
+- Pause
+- Resume
+- Stop
+- Previous
+- Next
+- Volume
+- Progress bar
+
+Future enhancement:
+
+Playback speed.
+
+---
+
+# Audio
+
+Background music:
+
+approximately 30% volume.
+
+Ambient sounds remain.
+
+Narration remains clear.
+
+Holy Spirit Bird wing sounds should remain subtle.
+
+Sparkle sounds should be soft and pleasant.
+
+---
+
+# Accessibility
+
+Support:
+
+- readable text
+- mobile screens
+- subtitles
+- scalable text
+- narration volume
+- future playback speed
+
+---
+
+# Analytics
+
+Useful analytics:
+
+- devotional opened
+- devotional completed
+- Read selected
+- Read in Sky selected
+- Read to Me selected
+- Sacred Focus Mode completed
+
+Analytics must not affect progression.
+
+---
+
+# Save Behaviour
+
+Permanent:
+
+weekly content history if desired.
+
+Session only:
+
+current devotional sky frame.
+
+Final sky frame remains until the session ends or another devotional replaces it.
+
+---
+
+# Design Rules
+
+Never interrupt the devotional with:
+
+achievement popups
+
+advertisements
+
+system notifications
+
+collectible messages
+
+combat
+
+vehicle prompts
+
+The devotional experience always takes priority.
+
+---
+
+# Performance
+
+The experience must remain suitable for:
+
+desktop browsers
+
+mobile browsers
+
+Graceful degradation is preferred over visual overload.
+
+---
+
+# Regression Checklist
+
+✓ Book glows
+
+✓ Prompt appears
+
+✓ Yes works
+
+✓ No works
+
+✓ Weekly content loads
+
+✓ Read works
+
+✓ Read in Sky works
+
+✓ Read to Me works
+
+✓ Chibi Milton lies on bed
+
+✓ Holy Spirit Bird writes correctly
+
+✓ Golden particles render
+
+✓ Sky text appears
+
+✓ Blur activates
+
+✓ Lighting changes
+
+✓ Music ducks
+
+✓ Narration works
+
+✓ Final sky frame remains
+
+✓ Gameplay resumes
+
+✓ Existing Grace Garden systems remain functional
+
+✓ Save data remains intact
+
+✓ Dark Forest remains unaffected
+
+---
+
+# Final Principle
+
+The Immersive Devotional Experience should become the feature players remember most about Grace Garden.
+
+It should feel less like opening a menu...
+
+and more like sitting quietly with God while His Word fills the sky.

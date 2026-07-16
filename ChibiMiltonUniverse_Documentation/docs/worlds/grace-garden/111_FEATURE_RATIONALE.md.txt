@@ -1,0 +1,433 @@
+---
+title: Grace Garden Feature Rationale
+document_id: 111
+status: AUTHORITATIVE
+version: 1.0
+owner: Milton Goh
+priority: HIGH
+---
+
+# Chibi Milton — Grace Garden
+## Feature Rationale
+
+# Purpose
+
+This document explains the reasoning behind every major gameplay feature in Grace Garden.
+
+Developers should understand the purpose of a feature before changing it.
+
+When proposing a replacement, the replacement should satisfy the same underlying purpose or improve upon it without compromising Grace Garden’s identity.
+
+---
+
+# Grace Garden Exists To...
+
+Introduce players to the Chibi Milton Universe through:
+
+- peace
+- exploration
+- Scripture
+- childlike wonder
+- God's grace
+
+It intentionally avoids beginning with conflict or fear.
+
+---
+
+# Open Exploration
+
+## Why it exists
+
+Exploration creates curiosity.
+
+Players naturally discover Scripture instead of being forced through lessons.
+
+The world feels alive because players choose where to go.
+
+---
+
+# No Combat
+
+## Why it exists
+
+Grace Garden is not about defeating enemies.
+
+It is about discovering God's goodness.
+
+Combat would distract from the emotional identity of the world.
+
+Future worlds provide combat.
+
+Grace Garden provides rest.
+
+---
+
+# Living Scripture Fragments
+
+## Why they exist
+
+Instead of rewarding players with coins,
+
+Grace Garden rewards them with God's Word.
+
+The player receives:
+
+truth
+
+encouragement
+
+renewal
+
+rather than material reward.
+
+---
+
+# Scripture Sky
+
+## Why it exists
+
+Most games remove the reward immediately.
+
+Grace Garden keeps God's Word visible.
+
+The sky slowly transforms into a reminder of Scripture.
+
+The environment itself changes because of God's Word.
+
+---
+
+# Holy Spirit Bird
+
+## Why he exists
+
+Holy Spirit Bird represents gentle guidance.
+
+He is always present.
+
+He encourages.
+
+He never condemns.
+
+He quietly points players toward truth.
+
+---
+
+# Benches
+
+## Why they exist
+
+Many games reward constant activity.
+
+Grace Garden also rewards stopping.
+
+The benches encourage players to:
+
+pause
+
+look around
+
+appreciate creation
+
+rest.
+
+---
+
+# Outdoor Bed
+
+## Why it exists
+
+The bed reinforces that rest is healthy.
+
+It teaches that slowing down is valuable.
+
+It also prepares players for the future Sacred Focus Mode experience.
+
+---
+
+# Swimming
+
+## Why it exists
+
+Swimming increases exploration.
+
+Water feels inviting instead of dangerous.
+
+Children naturally enjoy entering water.
+
+---
+
+# Diving
+
+## Why it exists
+
+Diving rewards curiosity.
+
+Players who explore deeper discover achievements.
+
+---
+
+# Moving Platforms
+
+## Why they exist
+
+Vertical movement creates discovery.
+
+Players experience:
+
+height
+
+viewpoints
+
+hidden collectibles
+
+without introducing danger.
+
+---
+
+# Futuristic Plane
+
+## Why it exists
+
+Flying is joyful.
+
+The plane rewards supporters while remaining easy to control.
+
+It encourages players to see Grace Garden from a new perspective.
+
+---
+
+# Shiny Stars
+
+## Why they exist
+
+They provide an optional premium exploration challenge.
+
+They encourage players to:
+
+fly
+
+search
+
+revisit locations
+
+without affecting the free experience.
+
+---
+
+# Premium Player Code
+
+## Why it exists
+
+The code rewards supporters.
+
+It unlocks optional content.
+
+It is never intended to make free players feel excluded.
+
+---
+
+# Achievement System
+
+## Why it exists
+
+Achievements celebrate experiences.
+
+Examples:
+
+resting
+
+exploring
+
+reading Scripture
+
+trying something unexpected
+
+rather than repetitive grinding.
+
+---
+
+# Leap of Faith
+
+## Why it exists
+
+Players often fall accidentally.
+
+Instead of punishment,
+
+Grace Garden turns the moment into encouragement.
+
+---
+
+# Deep Diver
+
+## Why it exists
+
+Encourages underwater exploration.
+
+Rewards curiosity.
+
+---
+
+# Rest and Relax
+
+## Why it exists
+
+Celebrates slowing down.
+
+---
+
+# Garden Explorer
+
+## Why it exists
+
+Encourages players to remain in the peaceful environment instead of rushing.
+
+---
+
+# Mind Rescuer
+
+## Why it exists
+
+Represents renewing the mind with God's Word.
+
+It is one of Grace Garden's central spiritual themes.
+
+---
+
+# Touch the Stars
+
+## Why it exists
+
+Provides an enjoyable premium completion challenge.
+
+---
+
+# Chibi Milton Universe Supporter
+
+## Why it exists
+
+Expresses gratitude toward supporters.
+
+---
+
+# I Need a Nap
+
+## Why it exists
+
+Adds humour.
+
+Reinforces rest.
+
+Fits the peaceful atmosphere.
+
+---
+
+# Sacred Focus Mode
+
+## Why it exists
+
+Reading devotionals inside a menu feels disconnected.
+
+Sacred Focus Mode transforms devotional reading into an experience.
+
+The world itself participates.
+
+---
+
+# Devotional Book
+
+## Why it exists
+
+Instead of hiding devotionals inside menus,
+
+the book becomes a meaningful place players return to.
+
+It functions like a spiritual landmark.
+
+---
+
+# Holy Spirit Bird Writing Animation
+
+## Why it exists
+
+God's Word should feel alive.
+
+Watching Holy Spirit Bird write Scripture creates emotional connection.
+
+The words are received,
+
+not merely displayed.
+
+---
+
+# World Blur
+
+## Why it exists
+
+Reduces distraction.
+
+The player's attention belongs on God's Word.
+
+---
+
+# Darkened Background
+
+## Why it exists
+
+Increases readability.
+
+Creates a peaceful evening atmosphere.
+
+Maintains the golden glow of Scripture.
+
+---
+
+# Final Sky Frame
+
+## Why it exists
+
+The devotional should continue speaking after the interaction ends.
+
+The final Scripture remains with the player throughout the rest of the run.
+
+---
+
+# Weekly Content
+
+## Why weekly instead of daily?
+
+Weekly devotionals provide:
+
+higher quality
+
+less pressure
+
+more meaningful study
+
+better production quality
+
+more anticipation
+
+---
+
+# Grace Garden as Home
+
+## Why?
+
+Players need a place of peace before entering worlds of conflict.
+
+Grace Garden becomes emotionally memorable.
+
+Future worlds become more meaningful because players always have a peaceful home to return to.
+
+---
+
+# Final Principle
+
+Every feature in Grace Garden should answer one question:
+
+**Does this help players experience God's grace, peace, joy, or truth in a memorable way?**
+
+If the answer is no,
+
+the feature probably belongs somewhere else.

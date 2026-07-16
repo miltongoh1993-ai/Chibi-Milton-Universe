@@ -1,0 +1,378 @@
+---
+title: Grace Garden Development Principles
+document_id: 110
+status: AUTHORITATIVE
+version: 1.0
+owner: Milton Goh
+priority: CRITICAL
+---
+
+# Chibi Milton — Grace Garden
+## Development Principles
+
+# Purpose
+
+This document defines the guiding principles behind every development decision in Grace Garden.
+
+It explains not merely what should be built, but why.
+
+Future Codex sessions should read this document before implementing new features.
+
+---
+
+# Core Mission
+
+Grace Garden exists to help people experience:
+
+- God's love
+- God's grace
+- God's peace
+- God's Word
+- Rest in Christ
+
+through a joyful interactive game.
+
+Everything added to Grace Garden should strengthen this mission.
+
+---
+
+# Primary Audience
+
+Grace Garden is designed for:
+
+- children
+- parents
+- families
+- churches
+- Christian schools
+- new believers
+- mature believers
+- non-believers who are curious
+
+The experience should never assume advanced gaming skill.
+
+---
+
+# Design Identity
+
+Grace Garden is:
+
+- peaceful
+- joyful
+- hopeful
+- colourful
+- beautiful
+- relaxing
+- Scripture-centered
+
+It is intentionally different from action games.
+
+---
+
+# Emotional Goal
+
+Players should finish a session feeling:
+
+✓ peaceful
+
+✓ encouraged
+
+✓ loved
+
+✓ refreshed
+
+✓ closer to God
+
+Never anxious.
+
+Never overwhelmed.
+
+---
+
+# Gameplay Philosophy
+
+The player is rewarded through:
+
+exploration
+
+discovery
+
+Scripture
+
+wonder
+
+rest
+
+curiosity
+
+not violence.
+
+---
+
+# Difficulty Philosophy
+
+Grace Garden is intentionally forgiving.
+
+Mistakes become discoveries.
+
+Example:
+
+falling off the world
+
+↓
+
+Leap of Faith achievement
+
+instead of punishment.
+
+---
+
+# Progression Philosophy
+
+Progress should feel natural.
+
+The player should never feel forced into repetitive grinding.
+
+Achievements celebrate experiences rather than chores.
+
+---
+
+# Scripture Philosophy
+
+Scripture is the greatest reward in Grace Garden.
+
+Living Scripture Fragments are not collectibles merely for completion.
+
+They exist to place God's Word before the player.
+
+---
+
+# Visual Philosophy
+
+Every environment should communicate:
+
+hope
+
+warmth
+
+life
+
+beauty
+
+light
+
+Golden-hour lighting should remain the dominant atmosphere.
+
+---
+
+# Holy Spirit Bird Philosophy
+
+Holy Spirit Bird represents gentle guidance.
+
+He never forces.
+
+He never condemns.
+
+He gently leads.
+
+Every animation should communicate this.
+
+---
+
+# Chibi Milton Philosophy
+
+Chibi Milton is intentionally relatable.
+
+He is learning.
+
+Growing.
+
+Trusting God.
+
+Players should see themselves in him.
+
+---
+
+# Exploration Philosophy
+
+The map should reward curiosity.
+
+Players should constantly wonder:
+
+"I wonder what's over there?"
+
+instead of
+
+"What am I supposed to grind next?"
+
+---
+
+# Interaction Philosophy
+
+Interactions should be:
+
+clear
+
+responsive
+
+delightful
+
+easy to understand
+
+Every interaction should teach the player something.
+
+---
+
+# Achievement Philosophy
+
+Achievements celebrate:
+
+exploration
+
+rest
+
+Scripture
+
+time with God
+
+discovery
+
+supporting the project
+
+Never encourage unhealthy play patterns.
+
+---
+
+# Premium Philosophy
+
+Premium content should add joy.
+
+Never remove joy from free players.
+
+The free experience should remain complete.
+
+Premium should feel like gratitude rather than restriction.
+
+---
+
+# Mobile Philosophy
+
+Grace Garden should remain enjoyable on phones.
+
+Every feature must consider:
+
+touch controls
+
+screen size
+
+performance
+
+readability
+
+---
+
+# Performance Philosophy
+
+Maintain stable browser performance.
+
+Avoid adding visual effects that make the game feel sluggish.
+
+Beauty should never destroy usability.
+
+---
+
+# Sacred Focus Mode Philosophy
+
+Sacred Focus Mode is not a cutscene.
+
+It is worshipful attention.
+
+Everything unnecessary fades away.
+
+The player focuses on:
+
+God's Word
+
+Holy Spirit Bird
+
+the devotional book
+
+Chibi Milton
+
+Nothing else competes for attention.
+
+---
+
+# Expansion Philosophy
+
+Every future world should have its own identity.
+
+Grace Garden must never lose its identity because another world exists.
+
+---
+
+# Canon Philosophy
+
+Gameplay may change.
+
+Canon should remain stable.
+
+Characters should remain recognizable across:
+
+games
+
+comics
+
+animations
+
+merchandise
+
+books
+
+---
+
+# Development Philosophy
+
+Prefer extending existing systems over replacing them.
+
+Respect working code.
+
+Avoid unnecessary rewrites.
+
+Incremental improvement is safer than large refactors.
+
+---
+
+# Testing Philosophy
+
+Every new feature should answer:
+
+Does this break Grace Garden?
+
+If yes,
+
+redesign it.
+
+---
+
+# Codex Philosophy
+
+Codex is a collaborator.
+
+Not an autonomous designer.
+
+When uncertain,
+
+preserve existing behavior.
+
+Never invent lore.
+
+Never invent mechanics.
+
+Never remove features without approval.
+
+---
+
+# Final Principle
+
+Grace Garden should feel like stepping into a peaceful place where God's Word fills the world and the player leaves more encouraged than when they arrived.

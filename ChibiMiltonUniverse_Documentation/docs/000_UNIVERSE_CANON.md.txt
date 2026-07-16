@@ -1,0 +1,378 @@
+---
+title: Chibi Milton Universe Canon
+document_id: 000
+status: AUTHORITATIVE
+version: 1.0
+owner: Milton Goh
+last_updated: 2026-07
+applies_to:
+  - Entire Chibi Milton Universe
+priority: Critical
+
+related_documents:
+  - 001_DEVELOPMENT_STANDARDS.md
+  - 002_ART_STYLE_GUIDE.md
+  - 003_AUDIO_STYLE_GUIDE.md
+  - 010_AI_DEVELOPER_START_HERE.md
+
+implementation_status: Active
+---
+
+# Chibi Milton Universe Canon
+
+## Purpose
+
+This document establishes the official canon of the Chibi Milton Universe.
+
+It serves as the highest-level creative and technical authority for the franchise.
+
+Every game, animation, comic, illustration, website, promotional campaign, educational resource, and future media project must follow this document unless Milton Goh explicitly approves an exception.
+
+If two documents conflict, this document takes precedence.
+
+---
+
+# Mission
+
+The Chibi Milton Universe exists to glorify Jesus Christ through joyful, Christ-centered, family-friendly entertainment.
+
+The universe seeks to encourage people of all ages to:
+
+- Know Jesus.
+- Love God's Word.
+- Grow in faith.
+- Experience God's grace.
+- Walk in wisdom.
+- Live with hope.
+
+Entertainment is never separated from biblical truth.
+
+Every project should ultimately point people toward Christ while remaining enjoyable, memorable, and accessible.
+
+---
+
+# Vision
+
+The Chibi Milton Universe is intended to become a long-term multimedia intellectual property.
+
+Potential expressions include:
+
+- Browser games
+- Mobile games
+- PC games
+- Console games
+- Animated series
+- Animated films
+- Comics
+- Children's books
+- Devotionals
+- Bible studies
+- Church resources
+- Educational materials
+- Merchandise
+- Licensing partnerships
+
+Each project should strengthen the identity of the universe rather than fragment it.
+
+---
+
+# Core Values
+
+Every project should consistently communicate:
+
+- Grace
+- Hope
+- Joy
+- Peace
+- Wisdom
+- Love
+- Faith
+- Courage
+- Childlike wonder
+
+These values should naturally emerge through gameplay, storytelling, dialogue, visual design, music, and player interaction.
+
+---
+
+# Christian Foundation
+
+The Chibi Milton Universe is built upon a grace-centered understanding of Scripture.
+
+Recurring biblical themes include:
+
+- Identity in Christ
+- The finished work of Jesus
+- God's grace
+- Faith
+- Prayer
+- Rest
+- Healing
+- Wisdom
+- The Holy Spirit
+- Spiritual growth
+- God's love
+- Victory in Christ
+
+Scripture should always be presented respectfully and accurately.
+
+---
+
+# Audience
+
+Primary Audience
+
+- Children
+- Families
+- Churches
+- Christian schools
+
+Secondary Audience
+
+- Casual gamers
+- Animation fans
+- Christian ministries
+- Bible readers
+- General audiences seeking wholesome entertainment
+
+The universe should remain welcoming to believers while understandable to those who are not yet Christians.
+
+---
+
+# Content Standards
+
+The Chibi Milton Universe is intentionally family-friendly.
+
+The following content is prohibited unless Milton explicitly approves an exception:
+
+- Blood
+- Gore
+- Graphic injury
+- Graphic death
+- Horror imagery
+- Sexual content
+- Nudity
+- Profanity
+- Crude humour
+- Drug use
+- Gambling promotion
+- Occult practices presented positively
+
+Spiritual warfare may be portrayed, but always from a biblical perspective and in a manner appropriate for families.
+
+---
+
+# Tone
+
+The universe should feel:
+
+- hopeful
+- peaceful
+- joyful
+- uplifting
+- adventurous
+- encouraging
+
+Humour is welcome.
+
+Cruelty is not.
+
+Fear may be used as a storytelling element but should never become the defining emotional experience.
+
+Hope should always have the final word.
+
+---
+
+# World Architecture
+
+The Chibi Milton Universe supports multiple standalone worlds.
+
+Each world should:
+
+- have its own gameplay identity
+- have its own progression
+- have its own collectibles
+- have its own achievements
+- have its own save file
+- have its own documentation
+
+All worlds inherit the shared canon while remaining mechanically independent.
+
+---
+
+# Save Architecture
+
+Each world maintains its own save data.
+
+Example:
+
+Grace Garden
+
+↓
+
+GraceGarden.save
+
+Dark Forest
+
+↓
+
+DarkForest.save
+
+Future worlds
+
+↓
+
+Independent save files
+
+Shared save architecture is encouraged.
+
+Shared player progression is prohibited.
+
+---
+
+# Shared Framework Philosophy
+
+The following systems should be reusable whenever practical:
+
+- Character Controller
+- Camera
+- Audio
+- Input
+- Analytics
+- Scene Loading
+- Settings
+- UI Framework
+- Save Framework
+
+Gameplay systems remain world-specific.
+
+---
+
+# Character Canon
+
+Every recurring character has a canonical appearance.
+
+Character redesigns should preserve recognizability.
+
+Recurring characters should remain visually consistent across:
+
+- games
+- comics
+- animation
+- marketing
+- merchandise
+
+Major redesigns require explicit approval.
+
+---
+
+# Art Philosophy
+
+The visual identity of the Chibi Milton Universe should remain:
+
+- stylized
+- colourful
+- optimistic
+- expressive
+- clean
+- readable
+
+Avoid:
+
+- photorealism
+- grotesque proportions
+- excessively dark aesthetics
+- visual clutter
+
+The art should appeal to both children and adults.
+
+---
+
+# Animation Philosophy
+
+Animation should emphasize:
+
+- readability
+- personality
+- charm
+- warmth
+- expressiveness
+
+Movement should feel intentional rather than exaggerated for its own sake.
+
+---
+
+# Audio Philosophy
+
+Music should strengthen the emotional identity of each world.
+
+Audio should encourage:
+
+- peace
+- wonder
+- worship
+- adventure
+- reflection
+
+Avoid overly aggressive or oppressive sound design unless temporarily required by the narrative.
+
+---
+
+# Technical Philosophy
+
+Shared systems should be modular.
+
+World-specific logic should remain isolated.
+
+Prefer extending existing frameworks over duplicating functionality.
+
+Documentation should evolve alongside implementation.
+
+---
+
+# AI Development Principles
+
+AI coding assistants should:
+
+- preserve existing functionality
+- avoid destructive refactoring
+- prioritize backward compatibility
+- document architectural changes
+- ask questions when requirements are unclear
+
+Never assume missing information.
+
+---
+
+# Documentation Philosophy
+
+Documentation is part of the product.
+
+If implementation changes, documentation should be updated as part of the same milestone.
+
+Outdated documentation should be treated as a bug.
+
+---
+
+# Final Principle
+
+Excellence honours God.
+
+Every environment, animation, gameplay mechanic, illustration, line of dialogue, musical composition, and technical system should be created with excellence, integrity, and a sincere desire to point people toward Jesus Christ.
+
+---
+
+# Related Documents
+
+- 001_DEVELOPMENT_STANDARDS.md
+- 002_ART_STYLE_GUIDE.md
+- 003_AUDIO_STYLE_GUIDE.md
+- 010_AI_DEVELOPER_START_HERE.md
+
+---
+
+# Revision History
+
+## Version 1.0
+
+- Initial universe canon established.
+- Defines franchise mission, architecture, artistic direction, and development philosophy.
