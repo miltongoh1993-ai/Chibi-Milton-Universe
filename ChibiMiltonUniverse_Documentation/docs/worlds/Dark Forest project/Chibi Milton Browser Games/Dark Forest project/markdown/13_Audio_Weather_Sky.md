@@ -2,17 +2,72 @@
 
 ## Music
 
-Before Chibi Devil’s defeat:
+# Background Music Progression
 
-`Dark Forest Game Music.mp3`
+## Phase 1 — Zones 1–3
 
-This is the renamed track originally titled “Devil Dragon’s Pride.”
+Track:
+Creepy Dark Forest.mp3
 
-After Chibi Devil’s defeat:
+Trigger:
+Immediately after Chibi Milton arrives through the Golden Portal and gameplay begins.
 
-`Holy Spirit My Trustworthy Guide.mp3`
+Loop:
+Yes
 
-Crossfade over approximately three seconds. The restored track continues during the final attack, restoration, Golden Pathway, map release, completion menu, and Continue Playing state.
+Purpose:
+Create an atmosphere of mystery, uneasiness, and exploration before combat begins.
+
+---
+
+## Phase 2 — Zones 4–9 and Boss Battle
+
+Track:
+Chibi Devil Dark Forest Boss Battle Theme.mp3
+
+Trigger:
+The moment Chibi Devil summons the first three Shadow Wisp Creatures in Zone 4.
+
+This music continues throughout:
+
+- Zone 4
+- Zone 5
+- Zone 6
+- Zone 7
+- Zone 8
+- Zone 9
+- Entire Chibi Devil boss battle
+
+Loop:
+Yes
+
+Transition:
+Crossfade from Creepy Dark Forest over approximately 2 seconds.
+
+---
+
+## Phase 3 — Restored Forest
+
+Track:
+Purified Forest.mp3
+
+Trigger:
+Immediately after Chibi Devil has been defeated and the boss battle ends.
+
+This music continues during:
+
+- Environmental restoration
+- Golden Pathway cutscene
+- Map of Human Plans ending
+- Victory celebration
+- Completion menu
+- Continue Playing mode
+
+Loop:
+Yes
+
+Transition:
+Crossfade from Chibi Devil Dark Forest Boss Battle Theme over approximately 3 seconds.
 
 ## Ambient Audio
 
